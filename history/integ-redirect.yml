@@ -1,7 +1,7 @@
 url: https://integ.ageg.ca/
-status: degraded
+status: up
 code: 200
-responseTime: 601
-lastUpdated: 2026-12-16T12:13:31.333Z
+responseTime: 82
+lastUpdated: 2026-12-16T21:39:09.480Z
 startTime: 2021-12-05T03:04:36.000Z
 generator: Upptime <https://github.com/upptime/upptime>
