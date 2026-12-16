@@ -1,7 +1,7 @@
 url: https://2mdgstaging.gitlab.io/
-status: up
+status: degraded
 code: 200
-responseTime: 310
-lastUpdated: 2026-12-16T00:58:26.629Z
+responseTime: 554
+lastUpdated: 2026-12-16T03:43:31.540Z
 startTime: 2021-12-04T21:45:30.000Z
 generator: Upptime <https://github.com/upptime/upptime>
