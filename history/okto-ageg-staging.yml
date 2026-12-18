@@ -1,7 +1,7 @@
 url: https://okto-ageg-staging.gitlab.io/
-status: up
+status: degraded
 code: 200
-responseTime: 357
-lastUpdated: 2026-12-18T15:26:09.450Z
+responseTime: 422
+lastUpdated: 2026-12-18T16:41:11.072Z
 startTime: 2022-08-27T16:26:30.000Z
 generator: Upptime <https://github.com/upptime/upptime>
