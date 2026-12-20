@@ -1,7 +1,7 @@
 url: https://okto-ageg.gitlab.io/
-status: up
+status: degraded
 code: 200
-responseTime: 304
-lastUpdated: 2026-12-19T21:57:16.860Z
+responseTime: 530
+lastUpdated: 2026-12-20T01:45:56.160Z
 startTime: 2022-08-27T16:26:29.000Z
 generator: Upptime <https://github.com/upptime/upptime>
