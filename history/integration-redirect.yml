@@ -1,7 +1,7 @@
 url: https://integration.ageg.ca/
-status: degraded
+status: up
 code: 200
-responseTime: 604
-lastUpdated: 2026-12-21T16:48:02.802Z
+responseTime: 79
+lastUpdated: 2026-12-21T17:36:49.329Z
 startTime: 2021-12-05T03:04:34.000Z
 generator: Upptime <https://github.com/upptime/upptime>
