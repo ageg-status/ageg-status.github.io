@@ -1,7 +1,7 @@
 url: https://www.usherbrooke.ca/
-status: up
+status: degraded
 code: 200
-responseTime: 484
-lastUpdated: 2026-12-25T16:20:40.462Z
+responseTime: 847
+lastUpdated: 2026-12-25T20:56:46.130Z
 startTime: 2021-12-05T06:18:36.000Z
 generator: Upptime <https://github.com/upptime/upptime>
